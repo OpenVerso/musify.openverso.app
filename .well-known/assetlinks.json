@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "verso.solutions.musify",
+      "sha256_cert_fingerprints": [
+        "AF:A2:44:E7:6D:A7:97:51:CD:79:73:18:0A:FA:77:B5:F6:2B:6E:4D:0E:D9:81:58:57:DD:11:7C:B7:C3:38:05"
+      ]
+    }
+  }
+]
