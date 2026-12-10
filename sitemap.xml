@@ -3,4 +3,10 @@
   <url>
     <loc>https://musify.openverso.app/</loc>
   </url>
+  <url>
+    <loc>https://musify.openverso.app/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://musify.openverso.app/terms/</loc>
+  </url>
 </urlset>
