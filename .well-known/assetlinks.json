@@ -8,7 +8,8 @@
       "namespace": "android_app",
       "package_name": "app.openverso.musify",
       "sha256_cert_fingerprints": [
-        "AF:A2:44:E7:6D:A7:97:51:CD:79:73:18:0A:FA:77:B5:F6:2B:6E:4D:0E:D9:81:58:57:DD:11:7C:B7:C3:38:05"
+        "AF:A2:44:E7:6D:A7:97:51:CD:79:73:18:0A:FA:77:B5:F6:2B:6E:4D:0E:D9:81:58:57:DD:11:7C:B7:C3:38:05",
+        "6B:B9:DA:8D:39:16:8C:55:F1:C4:91:72:94:87:02:9E:9B:F6:20:8D:23:4B:F5:48:41:18:CB:84:A5:0C:4A:61"
       ]
     }
   }
